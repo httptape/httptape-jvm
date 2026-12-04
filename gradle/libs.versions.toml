@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 testcontainers = "2.0.5"
 kotest = "6.2.7"
 junit-jupiter = "6.1.3"
